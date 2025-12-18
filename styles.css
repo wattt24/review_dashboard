@@ -1,0 +1,165 @@
+:root{
+    /* MODERN WHITE - RED THEME */
+    --bg: #fafafa;
+    --text: #1e1e1e;
+
+    --accent: #e11d48;
+    --accent-light: #f43f5e;
+    --accent-soft: #ffe5ea;
+
+    --radius: 18px;
+    --radius-round: 50%;
+    --max-width: 420px;
+
+    --shadow-soft: 0 8px 22px rgba(0,0,0,0.12);
+    --shadow-inner: inset 0 3px 8px rgba(0,0,0,0.08);
+}
+
+/* RESET */
+*{ box-sizing: border-box; }
+html, body{ height:100%; margin:0; }
+
+body{
+    font-family: Inter, system-ui, sans-serif;
+    background: var(--bg);
+
+    display:flex;
+    justify-content:center;
+
+    /* modern fade background */
+    background:
+        radial-gradient(900px 600px at 20% 0%, rgba(255,150,150,0.3), transparent),
+        radial-gradient(1200px 500px at 80% 90%, rgba(255,100,100,0.15), transparent),
+        var(--bg);
+}
+
+.container{
+    width:100%;
+    max-width: var(--max-width);
+    padding:28px 20px 50px;
+    min-height:100vh;
+}
+
+/* -------------------------------------------------- */
+/* BLOCK SECTION */
+/* -------------------------------------------------- */
+.container-block-platform{
+    background: white;
+    border-radius: var(--radius);
+    padding: 25px 18px;
+    margin-top: 20px;
+
+    box-shadow: var(--shadow-soft);
+    border: 1px solid #ffe4ea;
+}
+
+.color-blocks{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+}
+
+.block{
+    height:65px;
+    border-radius: var(--radius);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+
+    background: linear-gradient(135deg, var(--accent), var(--accent-light));
+    display:grid;
+    place-items:center;
+    font-size:1.05rem;
+    color:white;
+    font-weight:600;
+    letter-spacing:0.5px;
+    transition:0.25s;
+}
+
+.block:hover{
+    transform: translateY(-3px) scale(1.02);
+    box-shadow: 0 10px 20px rgba(225, 29, 72, 0.3);
+}
+
+/* -------------------------------------------------- */
+/* PRICE TEXT */
+/* -------------------------------------------------- */
+.price-text{
+    font-size:1.7rem;
+    font-weight:800;
+    color:var(--accent);
+    margin: 28px 0;
+    text-shadow: 0px 2px 8px rgba(225,29,72,0.25);
+}
+
+/* -------------------------------------------------- */
+/* PROFILE SECTION */
+/* -------------------------------------------------- */
+.profile-section{
+    background:white;
+    border-radius:var(--radius);
+    padding:20px 15px;
+    margin-top:20px;
+
+    box-shadow: var(--shadow-soft);
+    border: 1px solid #ffe4ea;
+}
+
+.profile-section h3{
+    font-size:1rem;
+    font-weight:700;
+    color:var(--accent);
+    margin-bottom:18px;
+    letter-spacing:1px;
+}
+
+.profile-list{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+/* profile items */
+.profile-item{
+    width:80px;
+    height:80px;
+    border-radius:var(--radius-round);
+    display:grid;
+    place-items:center;
+
+    background: linear-gradient(180deg,var(--accent),var(--accent-light));
+    box-shadow:0 6px 15px rgba(0,0,0,0.25);
+    position:relative;
+}
+
+/* inner circle */
+.avatar-placeholder{
+    width:72px;
+    height:72px;
+    border-radius:var(--radius-round);
+    background:white;
+    border:3px solid var(--accent);
+    display:grid;
+    place-items:center;
+
+    box-shadow: var(--shadow-inner);
+}
+
+/* +3 item */
+.profile-item:nth-child(3){
+    background:var(--accent);
+    color:white;
+    font-size:1.7rem;
+    font-weight:700;
+}
+
+/* add user text */
+.profile-add-user{
+    margin-top:18px;
+    font-size:1rem;
+    color:var(--accent);
+    font-weight:700;
+    cursor:pointer;
+    transition:0.2s;
+}
+.profile-add-user:hover{
+    opacity:0.7;
+}

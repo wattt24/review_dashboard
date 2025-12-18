@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikTok Icon with Image Badge</title>
+    <style>
+        /* CSS CODE START */
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            background-color: #4dc2f1; /* สีฟ้าพื้นหลัง */
+            font-family: sans-serif;
+        }
+
+        .app-screen-container {
+            padding: 20px;
+        }
+
+        .tiktok-icon-outer {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        .tiktok-icon-container {
+            position: relative; 
+            width: 72px; 
+            height: 72px;
+            margin-bottom: 5px;
+        }
+
+        /* ----------------------------------------
+           สไตล์สำหรับรูปภาพโลโก้
+        ---------------------------------------- */
+        .tiktok-img {
+            width: 100%;
+            height: 100%;
+            /* การทำให้มุมโค้งมนจะขึ้นอยู่กับรูปภาพที่คุณนำมาใส่ด้วย */
+            border-radius: 15px; 
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            /* Object-fit เพื่อให้รูปภาพพอดี */
+            object-fit: cover; 
+            display: block; /* ลบช่องว่างด้านล่าง */
+        }
+
+        /* ----------------------------------------
+           ป้ายแจ้งเตือน (คงเดิม)
+        ---------------------------------------- */
+        .notification-badge {
+            position: absolute;
+            top: -8px; 
+            right: -8px; 
+            background-color: #fe2c55; 
+            color: white;
+            font-size: 13px;
+            font-weight: bold;
+            width: 22px;
+            height: 22px;
+            border-radius: 50%; 
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+            z-index: 10; 
+            border: 3px solid #4dc2f1; /* ขอบรอบนอกสีพื้นหลัง */
+        }
+
+        .app-label {
+            color: white;
+            font-size: 12px;
+        }
+        /* CSS CODE END */
+    </style>
+</head>
+<body>
+
+    <div class="app-screen-container">
+        <div class="tiktok-icon-outer">
+            <div class="tiktok-icon-container">
+                
+                <img 
+                    src="images/logo_tiktok.png" 
+                    alt="TikTok Logo" 
+                    class="tiktok-img"
+                />
+                <div id="notification-badge" class="notification-badge">
+                    7
+                </div>
+            </div>
+            <div class="app-label">TikTok</div>
+        </div>
+    </div>
+    
+    <script>
+        // JAVASCRIPT CODE START
+        function updateNotificationCount(newCount) {
+            const badge = document.getElementById('notification-badge');
+
+            if (newCount > 0) {
+                badge.textContent = newCount;
+                badge.style.display = 'flex';
+            } else {
+                badge.textContent = '';
+                badge.style.display = 'none';
+            }
+        }
+        // JAVASCRIPT CODE END
+    </script>
+
+</body>
+</html>

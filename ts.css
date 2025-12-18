@@ -1,0 +1,49 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #f0f0f0; /* สีพื้นหลังอ่อน ๆ เพื่อให้เห็นไอคอนชัดเจน */
+    font-family: sans-serif;
+}
+
+.tiktok-icon-container {
+    position: relative; /* สำคัญ: เพื่อให้ป้ายแจ้งเตือนสามารถวางตำแหน่งสัมพัทธ์ได้ */
+    width: 80px;
+    height: 80px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.tiktok-icon {
+    width: 80px;
+    height: 80px;
+    background-color: #010101; /* พื้นหลังสีดำของไอคอน */
+    border-radius: 18px; /* ทำให้มุมโค้งมนคล้ายไอคอนแอป */
+    position: relative;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    /* ในการสร้างโลโก้ TikTok ที่ซับซ้อน จะต้องใช้ :before และ :after elements */
+    /* แต่ในตัวอย่างนี้จะแสดงแค่พื้นหลังสีดำเท่านั้น */
+}
+
+.notification-badge {
+    position: absolute;
+    top: -10px; /* ปรับตำแหน่งให้อยู่ด้านบน */
+    right: -10px; /* ปรับตำแหน่งให้อยู่ด้านขวา */
+    background-color: #fe2c55; /* สีแดงส้มของป้ายแจ้งเตือน */
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%; /* ทำให้เป็นวงกลม */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    z-index: 10; /* ให้ป้ายแจ้งเตือนอยู่ด้านบนสุด */
+}
